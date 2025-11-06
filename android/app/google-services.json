@@ -1,0 +1,97 @@
+{
+  "project_info": {
+    "project_number": "287574283219",
+    "project_id": "ecomerce-app-54e2a",
+    "storage_bucket": "ecomerce-app-54e2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287574283219:android:16fc674ef705c9093fd526",
+        "android_client_info": {
+          "package_name": "com.ecommerce301.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "287574283219-96h5o5csg0dva4l8rce925se1e1otn05.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7HyhQicqP4QPb1_6pjGo0CbRu1C6SqS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "287574283219-96h5o5csg0dva4l8rce925se1e1otn05.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287574283219:android:de4d0106526e05d73fd526",
+        "android_client_info": {
+          "package_name": "com.example.bmcfinal_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "287574283219-96h5o5csg0dva4l8rce925se1e1otn05.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7HyhQicqP4QPb1_6pjGo0CbRu1C6SqS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "287574283219-96h5o5csg0dva4l8rce925se1e1otn05.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287574283219:android:8ce77e675e8549d63fd526",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "287574283219-96h5o5csg0dva4l8rce925se1e1otn05.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7HyhQicqP4QPb1_6pjGo0CbRu1C6SqS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "287574283219-96h5o5csg0dva4l8rce925se1e1otn05.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
